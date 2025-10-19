@@ -1,0 +1,371 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+}
+
+/*barra de nav*/
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #000000ce;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 15px;
+    z-index: 100;
+}
+
+.logo img {
+    width: 20%;
+}
+
+.burger {
+  width: 50px;
+  height: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: end;
+  cursor: pointer;
+  z-index: 1006;
+  margin: 10px 0;
+}
+
+.linea {
+  width: 100%;
+  height: 4px;
+  background-color: #d8d8d8;
+  transition: all 0.6s ease;
+}
+
+.burger .linea:nth-child(2) {
+    width: 80%;
+}
+
+.burger .linea:nth-child(3) {
+    width: 60%;
+}
+
+.burger:hover .linea {
+  background-color: white;
+}
+
+.burger .activa:nth-child(1){
+    width: 60%;
+    transform: rotate(-45deg) translateY(14px);
+}
+
+.burger .activa:nth-child(2){
+    opacity: 0;
+}
+
+.burger .activa:nth-child(3){
+    width: 60%;
+    transform: rotate(45deg) translate(-1px, -14px);
+}
+
+.menu {
+    backdrop-filter: blur(8px);
+}
+
+nav {
+    background-color: #0000005b;
+    color: white;
+    width: 500px;
+    height: 200px;
+    position: absolute;
+    right: 0;
+    top: -450%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0 0 0 20px;
+    z-index: 100;
+    transition: all ease-in-out .7s;
+}
+
+.activo {
+    top: 0;
+}
+
+nav ul {
+    list-style: none;
+}
+
+.menu-item {
+    margin: 15px 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+}
+
+nav li {
+    transition: all ease-in-out .3s;
+}
+
+nav li:hover {
+  transform: scale(1.2);
+}
+
+
+
+
+main {
+    padding: 150px 0 0 0;
+    height: 90vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    backdrop-filter: blur(5px);
+    background-color: #00000052;
+    color: white;
+    text-align: center;
+}
+
+main h1{
+    margin: 55px 0;
+    font-weight: 900;
+    font-size: 3rem;
+}
+
+main p {
+    width: 900px;
+    margin: 0 auto;
+    font-weight: 700;
+    font-size: 1.7rem;
+}
+
+.main-text {
+    margin: 0 auto;
+    margin-top: 90px;
+    display: flex;
+    max-width: 1000px;
+}
+
+.blur {
+    position: absolute;
+    background-color: #00000031;
+    width: 100%;
+    height: 90vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url(../img/banner.jpg);
+}
+
+
+
+/*Novedades*/
+
+h2 {
+    width: 100%;
+    text-align: center;
+    margin: 90px 0 50px 0;
+}
+
+.novedades {
+    width: 100%;
+    margin: 70px 0;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.nov-cont {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin: 50px 0;
+    background-color: white;
+    width: 60%;
+    padding: 30px 20px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 3px #00000050;
+    transition: all 2s;
+}
+
+.nov-cont:hover {
+    box-shadow: 6px 7px 8px #00000067;
+    transform: scale(1.01);
+}
+
+.nov-text {
+    max-width: 350px;
+    margin: 0 0 0 50px;
+}
+
+.nov-btn {
+    margin-top: 40px;
+}
+
+.nov-cont img{
+    max-width: 200px;
+    margin-left: 40px;
+}
+
+
+/* Productos */
+
+.destacados {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0 60px;
+}
+
+.producto {
+    background-color: #ffffff;
+    border-radius: 1rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 1rem;
+    max-width: 300px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    margin: 20px 20px;
+}
+
+.producto:hover {
+  transform: translateY(-5px);
+}
+
+.producto h3{
+    margin: 1rem 0 2rem 0;
+    color: #e91e63;
+}
+
+.producto img {
+    width: 100%;
+    border-radius: 25px;
+}
+
+.producto button {
+    margin: 30px 0 10px 0;
+}
+
+.prod-btn{
+  background-color: transparent;
+  color: #080808;
+  padding: 0.5rem 1rem;
+  border: 2px solid #000000;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-negro {
+    background-color: black;
+    color: white
+}
+
+.prod-btn:hover {
+    cursor: pointer;
+    background-color: black;
+    color: white;
+}
+
+.nov-btn {
+    max-width: 200px;
+}
+
+.btn-negro:hover {  
+  background-color: #e91e63;
+  color: white;
+}
+
+
+/*footer*/
+
+/*footer*/
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 1.5rem 2rem;
+  background-color: #222;
+  color: #fff;
+  flex-wrap: wrap;
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-left img {
+  width: 120px;
+  margin-bottom: 0.5rem;
+}
+
+.footer-left p {
+  font-size: 0.9rem;
+  color: #ccc;
+  margin: 0;
+}
+
+.social-icons {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.social-icons img {
+  width: 30px;
+  height: 30px;
+  transition: transform 0.3s ease;
+}
+
+.social-icons img:hover {
+  transform: scale(1.1);
+}
+
+@media(max-width: 400px){
+    main h1{
+    margin: 55px 0;
+    font-weight: 900;
+    font-size: 3rem;
+}
+
+main p {
+    width: 80%;
+}
+
+.main-text {
+    margin: 0 auto;
+    margin-top: 90px;
+    display: flex;
+    flex-direction: column;
+    max-width: 1000px;
+}
+
+.novedades .nov-cont:nth-child(3){
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+.nov-cont img {
+    width: 100%;
+    margin: 0;
+}
+
+.nov-text {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin: 0;
+    justify-content: center;
+}
+}

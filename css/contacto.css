@@ -1,0 +1,320 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+}
+
+/*barra de nav*/
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #000000ce;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 15px;
+    z-index: 100;
+}
+
+.logo img {
+    width: 20%;
+}
+
+.burger {
+  width: 50px;
+  height: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: end;
+  cursor: pointer;
+  z-index: 1006;
+  margin: 10px 0;
+}
+
+.linea {
+  width: 100%;
+  height: 4px;
+  background-color: #d8d8d8;
+  transition: all 0.6s ease;
+}
+
+.burger .linea:nth-child(2) {
+    width: 80%;
+}
+
+.burger .linea:nth-child(3) {
+    width: 60%;
+}
+
+.burger:hover .linea {
+  background-color: white;
+}
+
+.burger .activa:nth-child(1){
+    width: 60%;
+    transform: rotate(-45deg) translateY(14px);
+}
+
+.burger .activa:nth-child(2){
+    opacity: 0;
+}
+
+.burger .activa:nth-child(3){
+    width: 60%;
+    transform: rotate(45deg) translate(-1px, -14px);
+}
+
+.menu {
+    backdrop-filter: blur(15px);
+}
+
+nav {
+    background-color: #0000005b;
+    color: white;
+    width: 500px;
+    height: 200px;
+    position: absolute;
+    right: 0;
+    top: -450%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0 0 0 20px;
+    z-index: 100;
+    transition: all ease-in-out .7s;
+}
+
+.activo {
+    top: 0;
+}
+
+nav ul {
+    list-style: none;
+}
+
+.menu-item {
+    margin: 15px 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+}
+
+nav li {
+    transition: all ease-in-out .3s;
+}
+
+nav li:hover {
+  transform: scale(1.2);
+}
+
+
+.banner-cont {
+    background-image: url(../img/banner-contacto.jpg);
+    height: 70vh;
+    margin-bottom: 100px;
+    padding-top: 100px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.banner-cont h2, .banner-cont p {
+    z-index: 20;
+    max-width: 280px;
+}
+
+.banner-cont h2 {
+    margin-bottom: 40px;
+}
+
+.blur {
+    position: absolute;
+    background-color: #000000b1;
+    width: 100%;
+    height: 70vh;
+    backdrop-filter: blur(3px);
+}
+
+.form-container {
+      display: flex;
+      background: #fff;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      max-width: 800px;
+      width: 100%;
+      margin: 0 auto;
+      margin-bottom: 100px;
+    }
+
+    .form-img {
+      flex: 1;
+      background-image: url('../img/galaxy.jpg'); /* tu imagen */
+      background-size: cover;
+      background-position: center;
+    }
+
+    form {
+      flex: 1;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      background: white;
+    }
+
+    input, textarea {
+      border: none;
+      border-bottom: 2px solid #000;
+      padding: 10px;
+      font-size: 16px;
+      outline: none;
+      background: transparent;
+    }
+
+    input::placeholder,
+    textarea::placeholder {
+      color: #888;
+    }
+
+    button {
+      background: black;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #333;
+    }
+
+    @media (max-width: 768px) {
+      .form-container {
+        flex-direction: column;
+      }
+      .form-img {
+        height: 250px;
+      }
+    }
+
+    .mapa {
+        margin: 0 auto;
+        margin-bottom: 50px;
+        width: 600px;
+        
+    }
+
+    .contac {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 300px;
+        margin-bottom: 100px;
+    }
+
+    .contac img{
+        width: 30px;
+        margin: 0 10px;
+    }
+
+    .contac p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /*footer*/
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 1.5rem 2rem;
+  background-color: #222;
+  color: #fff;
+  flex-wrap: wrap;
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-left img {
+  width: 120px;
+  margin-bottom: 0.5rem;
+}
+
+.footer-left p {
+  font-size: 0.9rem;
+  color: #ccc;
+  margin: 0;
+}
+
+.social-icons {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.social-icons img {
+  width: 30px;
+  height: 30px;
+  transition: transform 0.3s ease;
+}
+
+.social-icons img:hover {
+  transform: scale(1.1);
+}
+
+@media(max-width: 400px){
+  .banner-cont{
+    background-position: center;
+    background-size: cover;
+  }
+
+  .banner-cont h2 {
+    font-size: 3rem;
+  }
+
+  .banner-cont p{
+    font-size: 1.5rem;
+  }
+
+  .mapa {
+    width: 100%;
+  }
+
+  .contac {
+    padding: 0;
+  }
+
+  .form-container {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .form-img {
+    width: 100%;
+    height: 500px;
+    flex: none;
+  }
+}
